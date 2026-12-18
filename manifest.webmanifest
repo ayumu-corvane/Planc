@@ -1,0 +1,18 @@
+{
+  "name": "PlanC — Study Planner",
+  "short_name": "PlanC",
+  "description": "Make the plan. Make it happen.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#f47d9d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
